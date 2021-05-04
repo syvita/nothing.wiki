@@ -1,4 +1,4 @@
-# Nothing token, a derived concept out of nothing! 
+# Nothing token -A derived concept out of nothing! 
 Nothing has a vast traction in human history. In myths, religions and philosophy **God is understood to have created the universe "out of nothing".**
 In computing, "**nothing**" can be a keyword  used in place of something unassigned, a data abstraction. Although a computer's storage hardware always contains numbers, **"nothing" symbolizes a number skipped by the system when the programmer desires**.
 
