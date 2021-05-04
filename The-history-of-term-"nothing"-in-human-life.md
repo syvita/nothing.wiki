@@ -1,4 +1,8 @@
-**God is understood to have created the universe "out of nothing".**
+# Nothing token, a derived concept out of nothing! 
+In myth, religions and philosophy **God is understood to have created the universe "out of nothing".**
+In computing, "**nothing**" can be a keyword  used in place of something unassigned, a data abstraction. Although a computer's storage hardware always contains numbers, **"nothing" symbolizes a number skipped by the system when the programmer desires**.
+
+Therefore, despite the fact Nothing token emerged from no previous will or awareness and absolutely out of "nothing", it seems even nothing could be something really important to human life. Let's review some of those stories below. 
 
 ## Western philosophy
 Some would consider the study of "nothing" to be foolish. A typical response of this type is voiced by Giacomo Casanova (1725–1798) in conversation with his landlord, one Dr. Gozzi, who also happens to be a priest:
