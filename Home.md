@@ -4,3 +4,6 @@
 Below is the so-called genesis tweet for Nothing token after the creation day:
 
 https://twitter.com/cryptopanter/status/1366340179703775232?s=19
+
+And here is the contract address on Stacks explorer:
+https://explorer.stacks.co/txid/SP32AEEF6WW5Y0NMJ1S8SBSZDAY8R5J32NBZFPKKZ.micro-nothing?chain=mainnet
