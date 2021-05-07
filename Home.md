@@ -1,1 +1,1 @@
-Welcome to the nothing wiki!
+Welcome to the Nothing wiki!
