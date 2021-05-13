@@ -3,7 +3,7 @@
 
 Nothing is originated from nothing and without any previous will, So it doesn't owe anyone or anything!.. Also It doesn't care about any judgment, comments, media, celebrities, governments, planets, solar systems or even aliens since it has been there from the beginning day of universe creation and only showed up now! 
 
-
+![](https://github.com/syvita/nothing/blob/main/Wiki/Nothing_silhouette.jpg)
 
 Below is the so-called genesis tweet for Nothing token after the creation day:
 
