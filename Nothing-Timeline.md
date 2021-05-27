@@ -1,3 +1,5 @@
+## 27 May 2021:
+It is discovered a new group has **copied/stolen** the idea of Nothing token with exactly the same concept and name with ticker NADA to put it on sale for depleting users pocket(scam way)!... Unfortunately thieves and copy-makers are everywhere!!.. But **$MNO** (the real **original Nothing**) doesn't care about anything and have never done any ICO, or token-sale event and will never do that in future.. $MNO, Nothing token, will be distributed among users by free and fair airdrops and faucets in exchange for nothing! 
 
 ## 11 May 2021:
 Huzz (Nothing developer) sent 1 trillion $WMNO into the new faucet account owned by Pxydn (Nothing developer) 
