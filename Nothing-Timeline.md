@@ -1,5 +1,7 @@
 ## 7 June 2021:
-Upgrade done by Werner to Wrapped-Nothing version 7 and the newest feature of fungible token. The faucet on the website is still in v6 and soon will be enbaled to convert into WMNO-v7 by users. 
+Upgrade done by the community developer **Werner** to Wrapped-Nothing version 7 and the newest feature of fungible token. The faucet on the website is still in v6 and soon will be enbaled to convert into WMNO-v7 by users. 
+
+**Version 7** will be needed if you need to add a memo to a transfer. That should be the last wrapper for a long time as now it is finally in line with the SIP010 standard of Stacks chain(well as soon as that is activated anyway!). And it will be necessary if a token needs to be SIP-010 compliant. In the future there may be more wrappers for MNO but we'll always use **$MNO** as the original Nothing.
 
 ## 27 May 2021:
 It is discovered a new group has **copied/stolen** the idea of Nothing token with exactly the same concept and name with ticker NADA to put it on sale for depleting users pocket(scam way)!... Unfortunately, thieves and copy-makers are everywhere!!.. But **$MNO** (the real **original Nothing**) doesn't care about anything and have never done any ICO, or token-sale event and will never do that in future. $MNO, Nothing token, will be distributed among users by free and fair airdrops and faucets in exchange for nothing! 
