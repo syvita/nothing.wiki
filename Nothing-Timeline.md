@@ -1,5 +1,5 @@
 ## 7 June 2021:
-Upgrade done by the community developers **Werner** and **Asteria** to Wrapped-Nothing version 8 and the newest feature of fungible token. The faucet on the website is still in v6 and soon will be enbaled to convert into WMNO-v8 by users. 
+Upgrade done by the community developers **Hozz**, **Werner** and **Asteria** to Wrapped-Nothing version 8 and the newest feature of fungible token. The faucet on the website is still in v6 and soon will be enbaled to convert into WMNO-v8 by users. 
 
 **Version 8** will be needed if you need to add a memo to a transfer. That should be the last wrapper for a long time as now it is finally in line with the SIP010 standard of Stacks chain(well as soon as that is activated anyway!). And it will be necessary if a token needs to be SIP-010 compliant. In the future there may be more wrappers for MNO but we'll always use **$MNO** as the original Nothing.
 
