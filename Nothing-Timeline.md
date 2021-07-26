@@ -1,6 +1,12 @@
 ## 26 July 2021:
 It was a breaking news! The first ever swap between Nothing token, $MNO, and Bitcoin happened successfully. Thanks to dev Friedger and passionate **Nothing** member **Marc_of_Cane**, the amount of 1 million wrapped Nothing, $WMNO, decentralizedly exchanged among aforementioned users for the price of 20,000 $Sats! 
 
+TX address: 4b52d4913030de5d1174af0f798e2c4d0ab900d529005737f3999e7f5c5e0f7b
+
+Nothing seller: @MarcOfCane [des.thi]
+Nothing buyer: @friedger [eng]
+Sale amount: 1 million $MNO (in wrapped)
+Price: 20,000 Sats
 Nothing seller: @MarcOfCane 
 Nothing buyer: @friedger 
 Sale amount: 1 million $MNO (in wrapped)
