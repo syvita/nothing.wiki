@@ -1,3 +1,14 @@
+## 26 July 2021:
+It was a breaking news! The first ever swap between Nothing token, $MNO, and Bitcoin happened successfully. Thanks to dev Friedger and passionate **Nothing** member **Marc_of_Cane**, the amount of 1 million wrapped Nothing, $WMNO, decentralizedly exchanged among aforementioned users for the price of 20,000 $Sats! 
+
+Nothing seller: @MarcOfCane 
+Nothing buyer: @friedger 
+Sale amount: 1 million $MNO (in wrapped)
+Price: 20,000 Sats
+
+This is the way!
+$MNO or **Micro NOthing** is the first ever meme token built on **Bitcoin**! 
+
 ## 7 June 2021:
 Upgrade done by the community developers **Hozz**, **Werner** and **Asteria** to Wrapped-Nothing version 8 and the newest feature of fungible token. The faucet has also handed out v5, v6 and unwrapped MNO later you'll be able to revert (unwrap) to MNO and convert to Wrapped Nothing v8 if you have some of the other versions. 
 
