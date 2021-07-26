@@ -15,6 +15,9 @@ Price: 20,000 Sats
 This is the way!
 $MNO or **Micro NOthing** is the first ever meme token built on **Bitcoin**! 
 
+[Twitter link related to the event](https://twitter.com/wrappednothing/status/1419641151087423491?s=19)
+
+
 ## 7 June 2021:
 Upgrade done by the community developers **Hozz**, **Werner** and **Asteria** to Wrapped-Nothing version 8 and the newest feature of fungible token. The faucet has also handed out v5, v6 and unwrapped MNO later you'll be able to revert (unwrap) to MNO and convert to Wrapped Nothing v8 if you have some of the other versions. 
 
