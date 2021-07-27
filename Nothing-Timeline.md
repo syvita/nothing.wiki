@@ -1,3 +1,6 @@
+## 27 July 2021:
+Regarding the Nothingtoken website, there are around **17,7 trillion $WMNO left** to be distributed as the faucet to interested users...However, there still exist several other trillion WMNO out of faucet website in the original accounts. By the vote of Nothing community majority, 90% of all coins must be distributed/airdropped among Stacks users and other passionate crypto members. 
+
 ## 26 July 2021:
 It was a breaking news! The first ever swap between Nothing token, $MNO, and Bitcoin happened successfully. Thanks to dev Friedger and passionate **Nothing** member **Marc_of_Cane**, the amount of 1 million wrapped Nothing, $WMNO, decentralizedly exchanged among aforementioned users for the price of 20,000 $Sats! 
 
