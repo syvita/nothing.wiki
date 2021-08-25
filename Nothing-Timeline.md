@@ -1,3 +1,8 @@
+## 25 August 2021:
+The Nothing initial owner/user known as Brad_X ,in stacks community, sent around 10 trillion original $MNO into the Nothing faucet address along with the 90%-distribution roadmap of the token among the crypto community
+proof: https://explorer.stacks.co/txid/0x16425bee855135202f93d2b1d263c6f3498875ee6b50f17eff9effbaea756fb2
+
+...Nothing originated out of nothing with no prior will and supposed to get distributed as much as possible among various group of people in crypto space. Because all people deserve to have some Nothing in their pocket!
 ## 27 July 2021:
 Regarding the Nothingtoken website, there are around **17,7 trillion $WMNO left** to be distributed as the faucet to interested users...However, there still exist several other trillion WMNO out of faucet website in the original accounts. By the vote of Nothing community majority, 90% of all coins must be distributed/airdropped among Stacks users and other passionate crypto members. 
 
