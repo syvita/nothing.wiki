@@ -4,6 +4,7 @@ The Nothing initial owner/user known as Brad_X ,in stacks community, sent around
 proof: https://explorer.stacks.co/txid/0x16425bee855135202f93d2b1d263c6f3498875ee6b50f17eff9effbaea756fb2
 
 current balance of faucet address: SP31596TY1N33159BQCVEC9H16HP0KQ2VTD140157
+![Nothing balance](https://github.com/syvita/nothing/blob/main/Wiki/nothing1236.png)
 
 ...Nothing originated out of nothing with no prior will and supposed to get distributed as much as possible among various group of people in crypto space. Because all people deserve to have some Nothing in their pocket!
 ## 27 July 2021:
