@@ -1,5 +1,5 @@
 Nothing is an uninhabited ghost town in eastern Mohave County, Arizona, United States. 
-
+https://en.wikipedia.org/wiki/Nothing,_Arizona
 ## History:
 The locals told travelers it "got named by a bunch of drunks. Nothing has frequently been noted on lists of unusual place names.
 
