@@ -1,0 +1,1 @@
+Nothing is an uninhabited ghost town in eastern Mohave County, Arizona, United States. 
